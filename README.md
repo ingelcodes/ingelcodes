@@ -5,7 +5,7 @@
 <h2> 👧 👓 About Me 🇬🇭 🇨🇦 </h2>
 
 <p>
- I’m a Quality Assurance Manual Tester with a legal background and over 7 years of experience in managing sensitive documentation, improving operational workflows, and delivering client-driven solutions. 
+ I’m a Quality Assurance Tester with a legal background and over 7 years of experience in managing sensitive documentation, improving operational workflows, and delivering client-driven solutions. 
 
 I bring a unique blend of legal precision and technical insight, allowing me to bridge the gap between compliance and innovation. 
 
